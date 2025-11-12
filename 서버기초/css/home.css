@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    width: 25%;
+    height: 100vh;
+    background-color: rgba(35,35,35,100%);
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-logo {
+    color: rgba(92,77,246,100%);
+    font-family: 'Aerial-Black';
+    margin-left: 2em;
+    margin-top: 2em;
+    margin-bottom: 1.5em;
+    font-size: 2em;
+    width: 100%;
+}
+
+.menu-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 4em;
+    color: white;
+    font-size: 20px;
+    height: 30%;
+    justify-content: space-between;
+    gap: 1.5em;
+}
+
+.menu-icon {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    align-items: baseline;
+}
+
+.menu-list > a {
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+.menu-icon > i {
+    font-size: 30px;
+}
+
+.menu-icon:hover {
+    color: rgba(92,77,246,100);
+}
+
+@font-face {
+    font-family: 'Aerial-Black';
+    font-style: normal;
+    font-weight: 400;
+    src:url(../fonts/arial_black.ttf) format('truetype');
+    src: url(../fonts/arial_black.ttf) format('truetype');
+}
